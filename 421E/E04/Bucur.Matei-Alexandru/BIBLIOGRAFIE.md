@@ -22,8 +22,3 @@ Enunțul `Tema1.v0.3.pdf`, pp. 1–2, definește calculele X și Y, varianta de 
 | Verificarea aplicației | Clientul de test trimite cereri către rutele aplicației și permite verificarea conținutului răspunsurilor. | [Flask · Testing Flask applications](https://flask.palletsprojects.com/en/stable/testing/) |
 | Git și GitHub | Arhiva Git păstrează ramurile și commiturile. Repository-ul public identifică versiunea proiectului. | [Git · bundle](https://git-scm.com/docs/git-bundle) · [GitHub · Publicarea unui proiect local](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github) |
 
-## Asistență la rezolvare
-
-Pentru pregătirea codului, a explicațiilor și a testelor s-a folosit ChatGPT. Două decizii verificabile sunt rotunjirea lui (5/6) la un task și păstrarea rândurilor cu valori lipsă în pozițiile lor originale. Acestea sunt explicate în [nota tehnică din proiect](https://github.com/lbzedzedzed-ux/tema-python-e04/blob/bucur-matei-alexandru/421E/E04/Bucur.Matei-Alexandru/README.md#varianta-individual%C4%83).
-
-Linkul distribuibil al conversației se poate adăuga după generarea lui din meniul **Partajează** al conversației.
