@@ -11,6 +11,7 @@ Enunțul `Tema1.v0.3.pdf`, pp. 1–2, definește calculele X și Y, varianta de 
 | Subiect | Aplicare în soluție | Sursă |
 | --- | --- | --- |
 | Atribute de clasă și moștenire | `super().__init__` inițializează partea de angajat a managerului. `emp_count` se poate citi prin ambele instanțe. | [Python · Classes](https://docs.python.org/3/tutorial/classes.html) |
+| Suprascrierea metodelor | `Manager` moștenește clasa `Employee` și redefinește metoda `display_employee()` pentru a afișa doar numele taskurilor. | [Real Python · Object-Oriented Programming (OOP) in Python](https://realpython.com/python3-object-oriented-programming/) |
 | Dicționare | `dict(task)` copiază perechile, iar `keys()` furnizează numele taskurilor. | [Python · Mapping types](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict) |
 | Structuri pandas | Tabelul este un DataFrame. O singură coloană selectată cu un șir este o Series. | [pandas · 10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html) |
 | Citirea fișierului | `read_csv` interpretează antetul și câmpurile lipsă. | [pandas · read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html) |
