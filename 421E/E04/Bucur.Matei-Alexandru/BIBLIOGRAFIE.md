@@ -30,9 +30,6 @@ Enunțul `Tema1.v0.3.pdf`, pp. 1–2, definește calculele X și Y, varianta de 
 | TryHackMe · [Python for Beginners](https://tryhackme.com/resources/blog/python-for-beginners) și [Python: Simple Demo](https://tryhackme.com/room/pythonsimpledemo) | Variabile, condiții și bucle. În problema 1, două bucle `for` creează managerii și taskurile fiecăruia. |
 | TryHackMe · [Python Basics](https://tryhackme.com/room/pythonbasics) și [Python: Core Concepts](https://tryhackme.com/room/pythoncoreconcepts) | Liste, dicționare și șiruri de caractere. Funcția `creeaza_obiecte()` adaugă fiecare manager într-o listă și păstrează taskurile într-un dicționar. |
 | TryHackMe · [Python: Building Scripts](https://tryhackme.com/room/pythonbuildingscripts) | Funcții, parametri și valori returnate. În problema 2, `citeste_date()` încarcă datele, iar `selectii()` pregătește cele trei seturi de valori. |
-| TryHackMe · [Scripting](https://tryhackme.com/room/scripting) și [L4-3 Automation with Python](https://tryhackme.com/room/automationwithpython) | Automatizarea operațiilor repetitive, precum salvarea fiecărei figuri în fișierul PNG corespunzător. |
-| TryHackMe · [Jupyter 101](https://tryhackme.com/room/jupyter101) | Analiza tabelelor cu pandas și reprezentarea grafică a seriilor cu Matplotlib, bibliotecile folosite pentru `data.csv`. |
-| TryHackMe · [Advent of Cyber 2023](https://tryhackme.com/room/adventofcyber2023), secțiunile „Data Science 101” și „Python3 Crash Course” | Exerciții de analiză a datelor în Python, utile pentru interpretarea valorilor din grafice. |
 
 ### Python în securitatea informatică
 
@@ -40,4 +37,3 @@ Aceste materiale TryHackMe extind studiul limbajului dincolo de cerințele celor
 
 - Ghid introductiv — [Python for Cybersecurity: A Hands-On Introduction](https://tryhackme.com/resources/blog/python-for-cybersecurity-a-hands-on-introduction)
 - Laboratoare de programare — [Python for Pentesters](https://tryhackme.com/room/pythonforcybersecurity), [Python: Pentesting Scripts](https://tryhackme.com/room/pythonpentestingscripts) și [Intro PoC Scripting](https://tryhackme.com/room/intropocscripting)
-- Exercițiu practic — [Python Playground](https://tryhackme.com/room/pythonplayground)
