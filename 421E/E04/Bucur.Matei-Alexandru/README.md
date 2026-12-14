@@ -23,7 +23,7 @@ py -3.12 -m venv .venv
 | Interfața web Flask | `python app.py` |
 | Suita completă de teste | `python -m pytest -q` |
 
-După `python app.py`, deschide [pagina locală](http://127.0.0.1:5000) și alege **Toate**, **Primele 15** sau **Ultimele 5**. Sub fiecare grafic, **Vezi valorile din grafic** deschide tabelul de control. Oprește serverul cu **Ctrl+C**. După rulare, poți deschide `grafice/index.html` direct în browser. Păstrează cele trei imagini în același folder cu pagina.
+După `python app.py`, deschide [pagina locală](http://127.0.0.1:5000) pentru a vedea cele trei grafice unul sub altul. Linkurile de sus duc direct la fiecare grafic. Apasă pe **Vezi valorile** sub un grafic pentru a deschide tabelul corespunzător. Oprește serverul cu **Ctrl+C**. După rulare, poți deschide `grafice/index.html` direct în browser. Păstrează cele trei imagini în același folder cu pagina.
 
 ## Varianta individuală
 
@@ -57,7 +57,7 @@ Intervalele de mai sus corespund fișierului de curs. Pe exemplul sintetic, ulti
 
 ## Verificare și predare
 
-`tests/test_tema.py` verifică moștenirea, constructorul, contoarele, cheile și independența taskurilor. `tests/test_grafice.py` compară seriile, indicii, culorile și markerii cu cerința. `tests/test_pagina.py` verifică navigarea și referințele la grafice. `tests/test_flask.py` folosește fixture-ul `tmp_path` al pytest și clientul de test Flask pentru pagină și imagini.
+`tests/test_tema.py` verifică moștenirea, constructorul, contoarele, cheile și independența taskurilor. `tests/test_grafice.py` compară seriile, indicii, culorile și markerii cu cerința. `tests/test_pagina.py` verifică linkurile, imaginile și tabelele. `tests/test_flask.py` folosește fixture-ul `tmp_path` al pytest și clientul de test Flask pentru pagină și imagini.
 
 Documentația Word cu rezultatele pentru CSV-ul de curs însoțește arhiva de predare. [Bibliografia comentată](BIBLIOGRAFIE.md) leagă fiecare sursă de o operație. [Repository-ul GitHub](https://github.com/lbzedzedzed-ux/tema-python-e04) și [ramura individuală](https://github.com/lbzedzedzed-ux/tema-python-e04/tree/bucur-matei-alexandru) identifică proiectul.
 
