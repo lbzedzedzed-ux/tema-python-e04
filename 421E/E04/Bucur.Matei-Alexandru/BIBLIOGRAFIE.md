@@ -28,6 +28,7 @@ Enunțul `Tema1.v0.3.pdf`, pp. 1–2, definește calculele X și Y, varianta de 
 | Resursă | Legătura cu tema |
 | --- | --- |
 | Udemy · Dr. Angela Yu, [100 Days of Code™: The Complete Python Pro Bootcamp](https://www.udemy.com/course/100-days-of-code/) | Programare orientată pe obiecte pentru clasele `Employee` și `Manager`, prelucrarea datelor cu pandas, grafice cu Matplotlib și aplicații web cu Flask. |
+| YouTube · Dan Adams, freeCodeCamp.org, [Python Object Oriented Programming (OOP) – Full Course for Beginners](https://www.youtube.com/watch?v=iLRZi0Gu8Go) | În problema 1, clasa `Manager` moștenește atributele și metodele clasei `Employee` și redefinește `display_employee()` pentru a afișa numele taskurilor. |
 | TryHackMe · [Python for Beginners](https://tryhackme.com/resources/blog/python-for-beginners) și [Python: Simple Demo](https://tryhackme.com/room/pythonsimpledemo) | Variabile, condiții și bucle. În problema 1, două bucle `for` creează managerii și taskurile fiecăruia. |
 | TryHackMe · [Python Basics](https://tryhackme.com/room/pythonbasics) și [Python: Core Concepts](https://tryhackme.com/room/pythoncoreconcepts) | Liste, dicționare și șiruri de caractere. Funcția `creeaza_obiecte()` adaugă fiecare manager într-o listă și păstrează taskurile într-un dicționar. |
 | TryHackMe · [Python: Building Scripts](https://tryhackme.com/room/pythonbuildingscripts) | Funcții, parametri și valori returnate. În problema 2, `citeste_date()` încarcă datele, iar `selectii()` pregătește cele trei seturi de valori. |
