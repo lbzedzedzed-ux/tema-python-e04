@@ -5,7 +5,7 @@ Departament comun `E04_Bucur_Petrescu` · Ramură individuală `bucur-matei-alex
 
 ## Pornire în Windows și VS Code
 
-Deschide în VS Code folderul `421E/E04/Bucur.Matei-Alexandru` și alege **Terminal → New Terminal**. Copiază fișierul de curs `data.csv` din arhiva de predare în acest folder, lângă `main.py`. Pentru a încerca aplicația cu date fictive, după instalare execută `.\.venv\Scripts\python.exe date_demo.py` înainte de prima rulare. Scriptul creează un CSV cu 24 de rânduri sintetice și protejează un fișier deja existent. Comenzile de mai jos folosesc Python 3.12 și nu necesită activarea mediului în PowerShell.
+Deschide în VS Code folderul `421E/E04/Bucur.Matei-Alexandru` și alege **Terminal → New Terminal**. Fișierul de curs `data.csv` cu 169 de înregistrări este inclus lângă `main.py`. Poți rula proiectul direct după instalarea dependențelor. Scriptul opțional `date_demo.py` creează 24 de rânduri fictive doar dacă fișierul lipsește. Comenzile de mai jos folosesc Python 3.12 și nu necesită activarea mediului în PowerShell.
 
 ```powershell
 py -3.12 -m venv .venv

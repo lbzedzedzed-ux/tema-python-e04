@@ -3,4 +3,5 @@ __pycache__/
 .pytest_cache/
 .venv/
 data.csv
+!/421E/E04/Bucur.Matei-Alexandru/data.csv
 grafice/
