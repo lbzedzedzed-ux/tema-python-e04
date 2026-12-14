@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grafice din data.csv · $student</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.55 Inter, "Segoe UI", sans-serif; background: #f4f6f3; color: #15332b; }
+    * { box-sizing: border-box; }
+    body { max-width: 64rem; margin: auto; padding: 2.4rem clamp(.8rem, 4vw, 3rem) 3rem; }
+    header { margin-bottom: 1.6rem; }
+    h1 { margin: .3rem 0; font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -.035em; }
+    header p { margin: .4rem 0 0; color: #42594e; }
+    nav { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1rem; }
+    nav a { color: #174c3a; padding: .4rem 1rem; text-decoration: none; border: 1px solid #b8c9be; border-radius: 2rem; background: #fff; }
+    nav a:hover { background: #e4ece7; }
+    nav a[aria-current="page"] { background: #174c3a; color: white; border-color: #174c3a; }
+    section { background: #fff; border: 1px solid #d3ded6; border-radius: 1rem; padding: clamp(.8rem, 2vw, 1.5rem); margin-bottom: 1.3rem; }
+    .selectie { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1rem; color: #4b6055; font-size: .92rem; }
+    .selectie p { margin: 0; }
+    img { width: 100%; height: auto; display: block; margin: 1rem 0; }
+    details { border-top: 1px solid #dee7e0; padding-top: .7rem; }
+    summary { cursor: pointer; font-weight: 600; color: #174c3a; }
+    .tabel { max-height: 21rem; overflow: auto; margin-top: .65rem; }
+    table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+    th, td { padding: .4rem .6rem; text-align: right; border-bottom: 1px solid #e4ebe5; }
+    th { color: #224e3a; background: #edf3ed; position: sticky; top: 0; }
+    th:first-child, td:first-child { text-align: left; }
+    :focus-visible { outline: 3px solid #a14516; outline-offset: 2px; }
+    [hidden] { display: none; }
+    @media (max-width: 32rem) { body { padding-top: 1.4rem; } .selectie { display: block; } th, td { padding: .3rem; } }
+    @media print { body { padding: 0; } nav { display: none; } section[hidden] { display: block; } section { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <header><h1>Grafice din data.csv</h1><p>$student · Grupa $grupa · Echipa $echipa</p></header>
+  <nav aria-label="Selecția înregistrărilor">$navigare</nav>
+  <main>$sectiuni</main>
+  <script>
+    const linkuri = Array.from(document.querySelectorAll("nav a"));
+    function afiseazaSelectia() {
+      const activ = linkuri.find(link => link.hash === location.hash) || linkuri[0];
+      for (const link of linkuri) {
+        const selectat = link === activ;
+        document.querySelector(link.hash).hidden = !selectat;
+        if (selectat) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      }
+    }
+    window.addEventListener("hashchange", afiseazaSelectia);
+    afiseazaSelectia();
+  </script>
+</body>
+</html>
