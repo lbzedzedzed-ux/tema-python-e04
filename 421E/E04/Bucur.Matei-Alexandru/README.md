@@ -79,3 +79,5 @@ python app.py
 py -m pytest -v
 
 py -m pip install -r requirements.txt
+
+py -m venv .venv && call .venv\Scripts\activate.bat && python -m pip install -r requirements.txt && python main.py
