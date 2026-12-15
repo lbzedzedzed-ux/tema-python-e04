@@ -32,7 +32,7 @@ Enunțul `Tema1.v0.3.pdf`, pp. 1–2, definește calculele X și Y, varianta de 
 | TryHackMe · [Python for Beginners](https://tryhackme.com/resources/blog/python-for-beginners) și [Python: Simple Demo](https://tryhackme.com/room/pythonsimpledemo) | Variabile, condiții și bucle. În problema 1, două bucle `for` creează managerii și taskurile fiecăruia. |
 | TryHackMe · [Python Basics](https://tryhackme.com/room/pythonbasics) și [Python: Core Concepts](https://tryhackme.com/room/pythoncoreconcepts) | Liste, dicționare și șiruri de caractere. Funcția `creeaza_obiecte()` adaugă fiecare manager într-o listă și păstrează taskurile într-un dicționar. |
 | TryHackMe · [Python: Building Scripts](https://tryhackme.com/room/pythonbuildingscripts) | Funcții, parametri și valori returnate. În problema 2, `citeste_date()` încarcă datele, iar `selectii()` pregătește cele trei seturi de valori. |
-
+https://chatgpt.com/share/6b2105c6-a28c-83ed-9586-d55c41f43775 -> link-ul pentru chatgpt
 ### Python în securitatea informatică
 
 Aceste materiale TryHackMe extind studiul limbajului dincolo de cerințele celor două probleme.
