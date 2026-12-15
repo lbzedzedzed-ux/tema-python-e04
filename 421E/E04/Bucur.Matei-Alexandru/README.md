@@ -62,3 +62,13 @@ Intervalele de mai sus corespund fișierului de curs. Pe exemplul sintetic, ulti
 Documentația Word cu rezultatele pentru CSV-ul de curs însoțește arhiva de predare. [Bibliografia comentată](BIBLIOGRAFIE.md) leagă fiecare sursă de o operație. [Repository-ul GitHub](https://github.com/lbzedzedzed-ux/tema-python-e04) și [ramura individuală](https://github.com/lbzedzedzed-ux/tema-python-e04/tree/bucur-matei-alexandru) identifică proiectul.
 
 Pentru predarea din curs, acest folder personal se plasează în `Shared / General / rezolvare.tema.de.parcurs / 421E / E04`.
+
+Comenzi folosite:
+python -m pip install -r requirements.txt
+python main.py
+python -m problema1.main
+python -m problema2.grafice
+py main.py
+python app.py
+py -m pytest -v
+py -m pip install -r requirements.txt
