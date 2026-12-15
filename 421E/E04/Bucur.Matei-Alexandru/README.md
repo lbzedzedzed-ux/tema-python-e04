@@ -65,10 +65,17 @@ Pentru predarea din curs, acest folder personal se plasează în `Shared / Gener
 
 Comenzi folosite:
 python -m pip install -r requirements.txt
+
 python main.py
+
 python -m problema1.main
+
 python -m problema2.grafice
+
 py main.py
+
 python app.py
+
 py -m pytest -v
+
 py -m pip install -r requirements.txt
